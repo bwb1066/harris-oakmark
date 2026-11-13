@@ -13,6 +13,7 @@ async function loadSidekick() {
   import('./utils/lazyhash.js');
   import('./utils/favicon.js');
   import('./utils/footer.js').then(({ default: footer }) => footer());
+  import('./utils/beacon.js').then(({ default: beacon }) => beacon());
   // Structures the prose sections that carry a Section Metadata `style`.
   import('./sections.js').then(({ default: enhance }) => enhance());
 
