@@ -1,7 +1,7 @@
 import { getMetadata } from '../../scripts/ak.js';
 
 /**
- * Sparkle button that opens the Brand Concierge.
+ * Sparkle button that opens the Brand Chat.
  *
  * Synthesized rather than authored, like the mega-menu Close button and the
  * mobile hamburger, so an edit to a nav fragment can't drop the only way into
@@ -13,10 +13,10 @@ import { getMetadata } from '../../scripts/ak.js';
  * simply doesn't appear on a page that isn't wired for the concierge.
  */
 
-const WIDGET_BASE = 'https://bwb1066.github.io/brand-concierge/widget/';
+const WIDGET_BASE = 'https://bwb1066.github.io/brand-chat/widget/';
 // Version query busts the browser/CDN module cache when the widget updates
 // (GitHub Pages serves it with max-age=600 and no revalidation).
-const WIDGET_URL = `${WIDGET_BASE}brand-concierge.js?v=commerce2`;
+const WIDGET_URL = `${WIDGET_BASE}brand-chat.js?v=commerce2`;
 
 const SUPABASE_URL = getMetadata('concierge-url');
 const SUPABASE_KEY = getMetadata('concierge-key');
